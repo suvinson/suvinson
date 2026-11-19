@@ -4,7 +4,7 @@
 - 💻 Completed internship: **Full Stack Developer @ Bevywise Networks**
 - 🌱 I'm currently learning: **Spring Boot, System Design**
 - 🎯 Daily Challenge: I solve at least one LeetCode problem every day
-- 📫 Ask me about: Java, Spring Boot, Full Stack Development
+- 📫 Ask me about: Java, Spring Boot, Full Stack Development.
 
 ---
 
