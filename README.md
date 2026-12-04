@@ -3,7 +3,7 @@
 <h1>Hi 👋, I'm Suvinson M</h1>
 
 **Full-Stack & AI-Workflow Software Developer**  
-B.Sc. Computer Science (CGPA: **8.19/10**) • Full Stack Intern @ **Bevywise Networks** • AI/ML Intern @ **MarcelloTech**
+B.Sc. Computer Science • Full Stack Intern @ **Bevywise Networks** • AI/ML Intern @ **MarcelloTech**
 
 [![Hexiz Live](https://img.shields.io/badge/Flagship-Hexiz%20Live-00E5FF?style=for-the-badge&logo=googlechrome&logoColor=black)](https://hexiz.pages.dev)
 [![LeetCode](https://img.shields.io/badge/LeetCode-364%2B%20Solved-FFA116?style=for-the-badge&logo=leetcode&logoColor=black)](https://leetcode.com/u/LUoJd2qgzz/)
