@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="340" height="200" viewBox="0 0 340 200">
+  <style>
+    * { font-family: 'Segoe UI', Ubuntu, "Helvetica Neue", Sans-Serif; }
+  </style>
+  <rect x="1" y="1" rx="5" ry="5" width="338" height="198" stroke="#141321" stroke-width="1" fill="#141321" />
+  <text x="26" y="36" style="font-size: 20px; font-weight: 700; fill: #fe428e;">Top Languages by Repo</text>
+
+  <g transform="translate(26, 56)">
+    <rect y="0" width="13" height="13" fill="#b07219" />
+    <text x="20" y="11.5" style="fill: #a9fef7; font-size: 13.5px;">Java</text>
+
+    <rect y="22" width="13" height="13" fill="#00B4AB" />
+    <text x="20" y="33.5" style="fill: #a9fef7; font-size: 13.5px;">Dart</text>
+
+    <rect y="44" width="13" height="13" fill="#e34c26" />
+    <text x="20" y="55.5" style="fill: #a9fef7; font-size: 13.5px;">HTML / CSS</text>
+
+    <rect y="66" width="13" height="13" fill="#f34b7d" />
+    <text x="20" y="77.5" style="fill: #a9fef7; font-size: 13.5px;">C++</text>
+
+    <rect y="88" width="13" height="13" fill="#3572A5" />
+    <text x="20" y="99.5" style="fill: #a9fef7; font-size: 13.5px;">Python</text>
+
+    <rect y="110" width="13" height="13" fill="#f1e05a" />
+    <text x="20" y="121.5" style="fill: #a9fef7; font-size: 13.5px;">JavaScript</text>
+  </g>
+
+  <g transform="translate(242, 118)">
+    <path d="M0.00,-56.00A56,56,0,0,1,55.89,3.52L32.93,2.07A33,33,0,0,0,0.00,-33.00Z" style="fill: #b07219; stroke-width: 2px;" stroke="#141321" />
+    <path d="M55.89,3.52A56,56,0,0,1,7.02,55.56L4.14,32.74A33,33,0,0,0,32.93,2.07Z" style="fill: #00B4AB; stroke-width: 2px;" stroke="#141321" />
+    <path d="M7.02,55.56A56,56,0,0,1,-47.28,30.01L-27.86,17.68A33,33,0,0,0,4.14,32.74Z" style="fill: #e34c26; stroke-width: 2px;" stroke="#141321" />
+    <path d="M-47.28,30.01A56,56,0,0,1,-53.26,-17.30L-31.38,-10.20A33,33,0,0,0,-27.86,17.68Z" style="fill: #f34b7d; stroke-width: 2px;" stroke="#141321" />
+    <path d="M-53.26,-17.30A56,56,0,0,1,-26.98,-49.07L-15.90,-28.92A33,33,0,0,0,-31.38,-10.20Z" style="fill: #3572A5; stroke-width: 2px;" stroke="#141321" />
+    <path d="M-26.98,-49.07A56,56,0,0,1,-0.00,-56.00L-0.00,-33.00A33,33,0,0,0,-15.90,-28.92Z" style="fill: #f1e05a; stroke-width: 2px;" stroke="#141321" />
+  </g>
+</svg>
